@@ -1,0 +1,6 @@
+# Nothing here gets built - this repo only serves JSON.
+# Local scratch only.
+*.local.json
+*.bak
+.vs/
+.vscode/
